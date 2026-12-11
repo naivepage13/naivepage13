@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="Arthur Moreira">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="Arthur Moreira">
   <defs>
-    <clipPath id="c"><rect width="900" height="190" rx="10"/></clipPath>
+    <clipPath id="c"><rect width="900" height="230" rx="10"/></clipPath>
   </defs>
   <g clip-path="url(#c)">
-    <rect width="900" height="190" fill="#161b22"/>
-    <path fill="#e6edf3" opacity="0.9" d="M0 105 q225 -44 450 0 t450 0 t450 0 t450 0 V190 H0Z">
+    <rect width="900" height="230" fill="#161b22"/>
+    <text x="40" y="58" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="600" fill="#e6edf3">Arthur Moreira</text>
+    <text x="40" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">Análise e Desenvolvimento de Sistemas · Florianópolis, SC</text>
+    <path fill="#e6edf3" opacity="0.9" d="M0 150 q225 -40 450 0 t450 0 t450 0 t450 0 V230 H0Z">
       <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="16s" repeatCount="indefinite"/>
     </path>
-    <path fill="#6e7681" opacity="0.95" d="M0 132 q225 36 450 0 t450 0 t450 0 t450 0 V190 H0Z">
+    <path fill="#6e7681" opacity="0.95" d="M0 176 q225 32 450 0 t450 0 t450 0 t450 0 V230 H0Z">
       <animateTransform attributeName="transform" type="translate" from="-900 0" to="0 0" dur="11s" repeatCount="indefinite"/>
     </path>
-    <path fill="#010409" d="M0 158 q225 -30 450 0 t450 0 t450 0 t450 0 V190 H0Z">
+    <path fill="#010409" d="M0 200 q225 -28 450 0 t450 0 t450 0 t450 0 V230 H0Z">
       <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="7s" repeatCount="indefinite"/>
     </path>
-    <text x="40" y="58" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="600" fill="#e6edf3">Arthur Moreira</text>
-    <text x="40" y="82" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">Análise e Desenvolvimento de Sistemas · Florianópolis, SC</text>
   </g>
 </svg>

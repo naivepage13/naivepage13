@@ -31,6 +31,6 @@ Trabalho com Java, Python e Lua, e estou aprofundando back-end e banco de dados.
 
 ## Atividade
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=naivepage13&bg_color=0d1117&color=8b949e&line=3fb950&point=e6edf3&area=true&area_color=3fb950&hide_border=true&hide_title=true" alt="Gráfico de atividade no GitHub" width="100%">
+<img src="assets/activity.svg" alt="Atividade no GitHub" width="100%">
 
 [LinkedIn](https://www.linkedin.com/in/moreirax) · [Instagram](https://instagram.com/arthur_gk12)
