@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="28" viewBox="0 0 360 28" role="img" aria-label="Estudando agora: Java e Python">
+  <circle cx="12" cy="14" r="9" fill="#3fb950" opacity="0.25">
+    <animate attributeName="r" values="5;10;5" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.45;0;0.45" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="12" cy="14" r="4.5" fill="#3fb950"/>
+  <text x="30" y="19" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">Estudando agora: Java e Python</text>
+</svg>
